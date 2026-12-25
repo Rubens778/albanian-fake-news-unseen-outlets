@@ -1,0 +1,13 @@
+{
+ "features": 34,
+ "split": "thesis split",
+ "outlets": 19,
+ "raw": {
+  "lightgbm_test_auc": 0.4669737261,
+  "outlet_named_correctly": 0.6124401914
+ },
+ "centred": {
+  "lightgbm_test_auc": 0.7843095525,
+  "outlet_named_correctly": 0.9966507177
+ }
+}

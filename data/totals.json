@@ -1,0 +1,32 @@
+{
+ "articles": 11961,
+ "outlets": 31,
+ "raw_articles": 13509,
+ "raw_outlets": 32,
+ "real": {
+  "outlets": 18,
+  "articles": 6676
+ },
+ "fake": {
+  "outlets": 13,
+  "articles": 5285
+ },
+ "albania": {
+  "outlets": 22,
+  "articles": 10150
+ },
+ "kosovo": {
+  "outlets": 9,
+  "articles": 1811
+ },
+ "thesis_split_articles": {
+  "train": 6966,
+  "val": 2190,
+  "test": 2805
+ },
+ "leave_one_outlet_out": {
+  "outlets": 29,
+  "articles": 11951
+ },
+ "every_dated_year_up_to_2022_has_one_label": true
+}
